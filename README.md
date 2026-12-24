@@ -4,13 +4,13 @@ some stuff
 
 ## Developing
 
-Once you've created a project and installed dependencies with `pnpm install`, start a development server:
+Once you've created a project and installed dependencies with `bun install`, start a development server:
 
 ```bash
-pnpm run dev
+bun run dev
 
 # or start the server and open the app in a new browser tab
-pnpm run dev -- --open
+bun run dev --open
 ```
 
 ## Building
@@ -18,10 +18,10 @@ pnpm run dev -- --open
 To create a production version of your app:
 
 ```bash
-pnpm run build
+bun run build
 ```
 
-You can preview the production build with `pnpm run preview`.
+You can preview the production build with `bun run preview`.
 
 
 Stripped down icon infinity scroller demo [here](https://github.com/MrExplode/homepage/tree/infiniscroller).
