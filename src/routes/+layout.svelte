@@ -1,5 +1,5 @@
 <script lang="ts">
-    import ThemeSwitch from '@/ThemeSwitch.svelte'
+    import ThemeSwitch from '#lib/components/ThemeSwitch.svelte'
     import '../app.css'
     import 'lenis/dist/lenis.css'
 

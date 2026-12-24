@@ -1,10 +1,10 @@
 <script lang="ts">
-    import avatar from '$lib/images/avatar.webp'
-    import github from '$lib/images/tech/github.svg'
-    import githubWhite from '$lib/images/tech/github-white.svg'
+    import avatar from '#lib/images/avatar.webp'
+    import github from '#lib/images/tech/github.svg'
+    import githubWhite from '#lib/images/tech/github-white.svg'
 
-    import TypeWriter from '@/TypeWriter.svelte'
-    import { Button } from '@/ui/button'
+    import TypeWriter from '#lib/components/TypeWriter.svelte'
+    import { Button } from '#lib/components/ui/button/index.ts'
 
     const descriptions = ['full stack engineer', 'devops engineer', 'drummer', 'light designer']
 </script>

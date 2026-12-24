@@ -1,7 +1,7 @@
 <script lang="ts">
-    import { cn } from '@/utils'
-    import { tech, type Tech } from '$lib/tech'
-    import TechWidget from '@/tech/TechWidget.svelte'
+    import { cn } from '#lib/components/utils.ts'
+    import { tech, type Tech } from '#lib/tech.ts'
+    import TechWidget from '#lib/components/tech/TechWidget.svelte'
 
     interface Props {
         class: string | undefined

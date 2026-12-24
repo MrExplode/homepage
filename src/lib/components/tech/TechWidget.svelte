@@ -1,7 +1,7 @@
 <script lang="ts">
-    import type { Tech } from '$lib/tech'
+    import type { Tech } from '#lib/tech.ts'
 
-    import * as HoverCard from '@/ui/hover-card'
+    import * as HoverCard from '#lib/components/ui/hover-card/index.ts'
     import { Portal } from 'bits-ui'
 
     interface Props {

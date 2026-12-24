@@ -30,7 +30,7 @@ import {
     tailwind,
     typescript,
     type Tech
-} from '$lib/tech'
+} from '#lib/tech.ts'
 
 export interface Project {
     name: string

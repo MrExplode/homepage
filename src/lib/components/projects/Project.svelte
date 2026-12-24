@@ -1,10 +1,10 @@
 <script lang="ts">
-    import type { Project } from '$lib/projects'
-    import { Button } from '@/ui/button'
-    import { Separator } from '@/ui/separator'
-    import github from '$lib/images/tech/github.svg'
-    import TechWidget from '@/tech/TechWidget.svelte'
-    // import github-white from '$lib/images/tech/github-white.svg'
+    import type { Project } from '#lib/projects.ts'
+    import { Button } from '#lib/components/ui/button/index.ts'
+    import { Separator } from '#lib/components/ui/separator/index.ts'
+    import github from '#lib/images/tech/github.svg'
+    import TechWidget from '#lib/components/tech/TechWidget.svelte'
+    // import github-white from '#lib/images/tech/github-white.svg'
 
     let { project }: { project: Project } = $props()
 </script>

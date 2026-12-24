@@ -1,12 +1,12 @@
 <script lang="ts">
     import Lenis from 'lenis'
 
-    import { Button } from '@/ui/button'
-    import Bio from '@/Bio.svelte'
-    import TechDisplay from '@/tech/TechDisplay.svelte'
+    import { Button } from '#lib/components/ui/button/index.ts'
+    import Bio from '#lib/components/Bio.svelte'
+    import TechDisplay from '#lib/components/tech/TechDisplay.svelte'
     import ArrowDown from '@lucide/svelte/icons/arrow-down'
-    import ProjectDisplay from '@/projects/ProjectDisplay.svelte'
-    import { browser } from '$app/environment'
+    import ProjectDisplay from '#lib/components/projects/ProjectDisplay.svelte'
+    import { browser } from '$app/env'
 
     let index: HTMLElement | null = null
     let projects: HTMLElement | null = null
