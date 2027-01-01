@@ -15,7 +15,7 @@
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "@internationalized/date": "^3.12.4",
-        "@lucide/svelte": "^1.96.0",
+        "@lucide/svelte": "^1.98.0",
         "@playwright/test": "^1.66.1",
         "@sveltejs/adapter-static": "^4.0.3",
         "@sveltejs/kit": "^3.7.1",
